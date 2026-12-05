@@ -1,0 +1,10 @@
+# About section. Fill this in and run update-cars.bat to show it on the site.
+# If name and story are both empty, the section stays hidden.
+# Put your photo in images\about\photo.jpg (portrait works best, about 800x1000).
+name=
+role=
+location=
+story:
+Write your story here. Separate paragraphs with a blank line.
+
+For example: who you are, why you started importing vehicles, what clients can expect from you.

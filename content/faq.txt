@@ -1,0 +1,28 @@
+# FAQ for the site. Each question starts with Q: and its answer starts with A:
+# Lines starting with # are ignored. After editing, run update-cars.bat.
+# The answers below only repeat what the site already says. Edit them, and add your own below.
+
+Q: Where do you import from?
+A: We import from Japan, the UK, Singapore, Dubai and more. Tell us what you need and we will source it.
+
+Q: Can I start with a deposit?
+A: Yes. You can start your import with a 50% deposit.
+
+Q: Are the prices on the site final?
+A: Prices shown are indicative and confirmed with you on WhatsApp before you commit.
+
+Q: Do you deliver to my door?
+A: Yes. We handle the shipping and the handover.
+
+Q: How do I get started?
+A: Message us on WhatsApp with the vehicle you have in mind, or use the form on this page, and we will take it from there.
+
+# Ideas to add once you have the real answers (remove the # at the start of each line):
+# Q: How long does an import take?
+# A: (your typical timeline from payment to delivery)
+# Q: What about import duties and clearing?
+# A: (what is included and what the client pays)
+# Q: How can I pay?
+# A: (your payment methods)
+# Q: Can I see the car before it ships?
+# A: (inspection reports, extra photos or video calls)
