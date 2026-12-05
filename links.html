@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tracking links | Mubaira Motors</title>
+<style>
+body{margin:0;background:#161616;color:#D8D0C5;font:300 1rem/1.6 system-ui,sans-serif;padding:28px 18px}
+main{max-width:760px;margin:0 auto}h1{font:600 2rem Georgia,serif;margin:0 0 6px}p{color:#9A948B;margin:0 0 20px}
+input{width:100%;box-sizing:border-box;background:#222;color:#D8D0C5;border:1px solid #444;border-radius:8px;padding:10px 12px;font:inherit}
+.row{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid #333}.row b{flex:0 0 150px;font-weight:500;color:#C5A059}
+.row code{flex:1;word-break:break-all;font-size:.85rem;color:#D8D0C5}button{background:#C5A059;color:#121212;border:0;border-radius:6px;padding:8px 14px;font:500 .9rem system-ui;cursor:pointer}
+.add{display:flex;gap:10px;margin:18px 0}
+</style></head><body><main>
+<h1>Tracking links</h1>
+<p>Use a different link in each place you advertise. When someone messages you from the site, the WhatsApp message ends with where they came from, for example (via instagram).</p>
+<label>Your website address</label><input id="base" value="https://mubairamotors.com/">
+<div class="add"><input id="new" placeholder="Add a source, for example tiktok or flyer"><button id="addb" type="button">Add</button></div>
+<div id="list"></div>
+<script>
+const S=["instagram","facebook","whatsapp-status","business-card","tiktok","flyer","signage"];
+const base=document.getElementById("base"),list=document.getElementById("list");
+function draw(){list.innerHTML="";S.forEach(s=>{const url=base.value.replace(/\/?$/,"/")+"?ref="+s;const r=document.createElement("div");r.className="row";r.innerHTML="<b>"+s+"</b><code></code><button type=button>Copy</button>";r.querySelector("code").textContent=url;r.querySelector("button").onclick=e=>{navigator.clipboard.writeText(url);e.target.textContent="Copied";setTimeout(()=>e.target.textContent="Copy",1200)};list.appendChild(r)})}
+document.getElementById("addb").onclick=()=>{const v=document.getElementById("new").value.trim().toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-|-$/g,"");if(v&&!S.includes(v)){S.push(v);document.getElementById("new").value="";draw()}};
+base.oninput=draw;draw();
+</script></main></body></html>
