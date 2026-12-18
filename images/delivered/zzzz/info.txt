@@ -1,0 +1,5 @@
+client=Mr. Nyava.
+city=Bindura
+date=December 2026
+car= Probox Van
+quote="amazing car, happy with the delivery"
