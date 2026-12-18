@@ -1,0 +1,5 @@
+car=2026 Land Cruiser Prado
+from=Japan
+eta= 20 to 25 December 2026
+status=out of Port
+note=To be home soon.
