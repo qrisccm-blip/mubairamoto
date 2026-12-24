@@ -1,0 +1,10 @@
+type= 2018 peugeot 3008
+km=160,967
+price=2,089
+usual=5,000
+country=Japan
+tag=One only
+color=Black
+transmission=Automatic
+fuel=Diesel
+description=ask more on WhatsApp

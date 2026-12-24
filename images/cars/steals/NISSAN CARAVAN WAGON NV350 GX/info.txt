@@ -1,0 +1,10 @@
+type= NISSAN CARAVAN
+km=241,9520
+price=8,000
+usual=10,000
+country=Japan
+tag=One only
+color=White
+transmission=Automatic
+fuel=Diesel
+description=ask more on WhatsApp
